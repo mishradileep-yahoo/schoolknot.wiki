@@ -7,3 +7,5 @@
 * Excellent ability to develop, develop and maintain core PHP & Drupal based websites and web applications
 * Worked on projects for clients such as AETN, ITHAKA, JSTOR, WAAM, CallProCRM, TIME INC, Kony.
 * Good analytical and presentation skills.
+
+## Education and Certifications
