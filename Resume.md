@@ -12,8 +12,10 @@
 * Bachelor of Engineering in Information Technology 2001-2005
   * **Institute** - Sobhasaria Engineering College, Sikar
   * **University** - University of Rajasthan, jaipur
-
-* Senior Secondary Education
+* Senior Secondary Education 1999-2001
   * PCM - Physics, Chemistry, Mathematics
   * **School** - Tagore Public School, Jaipur
+  * **Board** - Board of secondary education, Rajasthan
+* Secondary Education 1998-1999
+  * **School** - Govt. Secondary School, Kochhor, Sikar, Rajasthan
   * **Board** - Board of secondary education, Rajasthan
