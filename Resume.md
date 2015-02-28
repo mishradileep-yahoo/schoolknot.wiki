@@ -8,7 +8,12 @@
 * Worked on projects for clients such as AETN, ITHAKA, JSTOR, WAAM, CallProCRM, TIME INC, Kony.
 * Good analytical and presentation skills.
 
-## Education and Certifications
-* Bachelor of Engineering in Information Technology.
+## Education
+* Bachelor of Engineering in Information Technology 2001-2005
   * **Institute** - Sobhasaria Engineering College, Sikar
   * **University** - University of Rajasthan, jaipur
+
+* Senior Secondary Education
+  * PCM - Physics, Chemistry, Mathematics
+  * **School** - Tagore Public School, Jaipur
+  * **Board** - Board of secondary education, Rajasthan
