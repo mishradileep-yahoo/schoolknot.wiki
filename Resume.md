@@ -10,5 +10,5 @@
 
 ## Education and Certifications
 * Bachelor of Engineering in Information Technology.
-  * Institute - Sobhasaria Engineering College, Sikar
-  * University - University of Rajasthan, jaipur
+  * **Institute** - Sobhasaria Engineering College, Sikar
+  * **University** - University of Rajasthan, jaipur
