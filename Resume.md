@@ -9,3 +9,9 @@
 * Good analytical and presentation skills.
 
 ## Education and Certifications
++---------------------------------+--------------------------------+-----------------+
+| Title of the Degree with Branch | College/University             | Year of Passing |
++---------------------------------+--------------------------------+-----------------+
+| Bachelor of Engineering         | Sobhasaria Engineering College,| 2005            |
+| in Information Technology.      | Sikar. University of Rajasthan.|                 |
++---------------------------------+--------------------+-----------------------------+
