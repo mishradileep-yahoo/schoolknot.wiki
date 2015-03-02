@@ -9,7 +9,7 @@
 + Good analytical and presentation skills.
 
 ** Education
-|*Title of the Degree with Branch*|*College/University*|*Year of Passing*|
+| *Title of the Degree with Branch* | *College/University* | *Year of Passing* |
 |Bachelor of Engineering (Information Technology)|[[http://secs.ac.in/][Sobhasaria Engineering College,Sikar]]. [[http://www.uniraj.ac.in/][University of Rajasthan]]|2005
 
 
