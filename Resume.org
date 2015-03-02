@@ -23,3 +23,55 @@
 |Databases|MySql|
 |Scripting Languages|JavaScript, HTML|
 |UI Designing (UX)|HTML, CSS/CSS3, Responsive Website Design|
+
+** Experience History
+*** Kony Labs (Dec – 2013 to till date)
+**** Product Development Lead
++ Lead and manage a team of 10 members.
++ Provide technical and project leadership to the team, and mentorship to the individuals.
++ Technical Documentation, Task distribution and resource utilizations and people management
++ Responsibility for solving variety of complex and challenging business problems with cutting edge technology
++ Process setup and maintain for deployment and version control
+
+*** Cognizant Technology Solutions (April – 2011 to Dec – 2013)
+**** Senior Associate – Projects
++ Lead a team of 6-10 developers and designers that works as part of a development team.
++ Provide technical and project leadership to the team, and mentorship to the individuals.
++ As a part of CoE and PoC for Open Source Technology helping business team to get business and managers to setup development environment and providing proof of concepts.
++ Technical Documentation, Task distribution and resource utilizations
++ Technical direction and development process innovation.
++ Responsibility for solving variety of complex and challenging business problems with cutting edge technology
++ Explore new technologies and find the best tools
+
+*** Pratham Software INC. (Sep – 2009 to April – 2011)
+**** Senior Software Engineer
++ Lead a team of 2-5 developers and designers that works as part of a development team.
++ Provide technical and project leadership to the team, and mentorship to the individuals.
++ Technical Documentation
++ Technical direction and development process innovation.
++ Responsibility for solving variety of complex and challenging business problems with cutting edge technology
+
+*** smartData Enterprises (July – 2008 to Sep – 2009)
+**** Senior Software Engineer
++ Lead a team of 2-5 developers.
++ Provide technical and project leadership to the team, and mentorship to the individuals.
++ Technical Documentation
+
+*** Logicspice Consultancy Pvt Ltd (Dec – 2007 to July – 2008 AND May – 2006 to April – 2007)
+**** Software Consultant
+
++ Deliver the assigned task on time
++ Implement the solution and explore technology
+
+*** National Informatics Center (April – 2007 to Dec – 2007)
+**** Software Consultant
++ Implementing the solution and training end user.
++ Communicate with various Govt. departments and propose suitable IT solutions to facilitate them
+
+
+** Projects Undertaken (sorted by most recent first and including selected only)
+*** Kony Portals
+|Client|[[http://www.kony.com][Kony Labs]]|
+|Technology|Drupal 7 with MySql|
+|Team Size|10|
+|URLs|[[http://www.kony.com]], [[http://community.kony.com]], [[http://cloud.kony.com]]|
