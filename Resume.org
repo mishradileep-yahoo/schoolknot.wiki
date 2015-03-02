@@ -9,18 +9,9 @@
 + Good analytical and presentation skills.
 
 ** Education
-|Title of the Degree with Branch|College/University|Year of Passing
-|Bachelor of Engineering (Information Technology)|[[http://secs.ac.in/][Sobhasaria Engineering College,Sikar]]. [[http://secs.ac.in/][University of Rajasthan]]|2005
-+ *Bachelor of Engineering in Information Technology 2001-2005*
-  + Institute - Sobhasaria Engineering College, Sikar
-  + University - University of Rajasthan, jaipur
-+ Senior Secondary Education 1999-2001
-  + PCM - Physics, Chemistry, Mathematics
-  + School - Tagore Public School, Jaipur
-  + Board - Board of secondary education, Rajasthan
-+ Secondary Education 1998-1999
-  + School - Govt. Secondary School, Kochhor, Sikar, Rajasthan
-  + Board - Board of secondary education, Rajasthan
+|*Title of the Degree with Branch*|*College/University*|*Year of Passing*|
+|Bachelor of Engineering (Information Technology)|[[http://secs.ac.in/][Sobhasaria Engineering College,Sikar]]. [[http://www.uniraj.ac.in/][University of Rajasthan]]|2005
+
 
 ** Technical Skills
 |one|two|three|
