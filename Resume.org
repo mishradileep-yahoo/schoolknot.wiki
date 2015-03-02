@@ -70,8 +70,21 @@
 
 
 ** Projects Undertaken (sorted by most recent first and including selected only)
-*** Kony Portals
+1. *** Kony Portals
 |Client|[[http://www.kony.com][Kony Labs]]|
 |Technology|Drupal 7 with MySql|
 |Team Size|10|
 |URLs|[[http://www.kony.com]], [[http://community.kony.com]], [[http://cloud.kony.com]]|
+**** Project Description
+Kony is the leading enterprise mobility provider with over 350 customers in 45 countries. Kony deliver solutions that empower today’s leading organizations to compete in mobile time by rapidly delivering multi-edge mobile apps across the broadest array of devices and systems, today and in the future.
+
+Kony.com and community portal is developed on Drupal 7 CMS.
+
+***** Role:
++ Technical leader and people manager 
+
+***** Responsibilities:
++ Ensuring code security through testing, setting up of secure development and deployment procedures, helping the team to understand the issues
++ Sync with business and support team to continuous enhancement in features
++ Managing the Release and post release activities as per the application
++ Team technical training & mentoring team members
