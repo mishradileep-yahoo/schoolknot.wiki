@@ -14,5 +14,12 @@
 
 
 ** Technical Skills
-|one|two|three|
-|four|five|six|
+|Hardware / Platforms|Windows 98/XP/2000. Linux – Ubuntu
+|Technology|Open Source, LAMP|
+|Programming Languages|PHP, JavaScript|
+|CMS/Frameworks|Drupal 6/7, Wordpress, CakePHP, Smarty Template Engine, jQuery, AJAX, JSON|
+|Web development tools and IDEs|Photoshop, Dreamweaver, NetBeans, Eclipse|
+|Version Control Tools |SVN, GIT, CVS|
+|Databases|MySql|
+|Scripting Languages|JavaScript, HTML|
+|UI Designing (UX)|HTML, CSS/CSS3, Responsive Website Design|
