@@ -19,3 +19,5 @@
 * Secondary Education 1998-1999
   * **School** - Govt. Secondary School, Kochhor, Sikar, Rajasthan
   * **Board** - Board of secondary education, Rajasthan
+
+## Technical Skills
